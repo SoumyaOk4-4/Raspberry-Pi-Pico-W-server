@@ -1,1 +1,11 @@
 # Raspberry-Pi-Pico-W-server
+
+## CHANGES NEED BEFORE RUNNING
+
+```
+SSID = "<SSID NAME>"
+PASSWORD = "<SSID PASSWORD>"
+
+ADMIN_USER = "admin"
+ADMIN_PASS = "<ADMIN PASSWORD>"
+```
